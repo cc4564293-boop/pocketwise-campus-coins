@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## MoneyWise
+- All money rules and validation live in src/lib/finance.ts as pure functions, tested in src/test/finance.test.ts — keeps logic testable apart from UI.
+- Persistence is browser localStorage via src/hooks/use-finance.ts, read in useEffect — no backend by requirement; avoids hydration mismatch.
